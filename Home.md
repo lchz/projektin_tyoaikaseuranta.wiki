@@ -7,4 +7,5 @@ Valmiiksi:
 ***
 Tulevia:
 - from myPage-task to task.html, add link
+- Notification when removed a task
 
