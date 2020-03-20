@@ -1,3 +1,11 @@
+Tags:
+- git tag tagName
+- git push origin tagName
+-----------------
+- git tag -d tagName
+- git push origin :refs/tags/tagName
+
+***
 Valmiiksi:
 
 - Vain ne, jotka on ilmoittanut projektille, voi lisätä tehtäviä.
