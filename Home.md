@@ -16,6 +16,7 @@ Valmiiksi:
 Tulevia:
 - from myPage-task to task.html, add link
 - Notification when removed a task
-- Master can assign tasks to a participant
+- (Master can assign tasks to a participant)
 - Different myPage for MASTER ("My created project")
 - MASTER: data per project, data per participant
+- Task can have comments from other participants and master
