@@ -9,4 +9,4 @@ Tulevia:
 - from myPage-task to task.html, add link
 - Notification when removed a task
 - Master can assign tasks to a participant
-
+- Different myPage for MASTER ("My created project")
