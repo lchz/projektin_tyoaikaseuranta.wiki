@@ -13,12 +13,12 @@ Valmiiksi:
 - Lisää yksittäisen tehtävän sivu.
 - Notification when removed a task
 - Different myPage for MASTER ("My created project")
-
-***
-vk4:
-- from myPage-task to task.html, add link
 - MASTER: data per project, data per participant
 
+***
+vk5:
+- Sort data in html
+- Search for data
 ***
 - Task can have comments from other participants and master
 - (Master can assign tasks to a participant)
