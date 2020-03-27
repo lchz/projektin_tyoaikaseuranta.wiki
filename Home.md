@@ -20,5 +20,6 @@ vk5:
 - Sort data in html
 - Search for data
 ***
+- Master add / remove a participant
 - Task can have comments from other participants and master
 - (Master can assign tasks to a participant)
