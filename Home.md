@@ -4,6 +4,8 @@ Tags:
 -----------------
 - git tag -d tagName
 - git push origin :refs/tags/tagName
+***
+heroku addons:destroy heroku-postgresql:hobby-dev
 
 ***
 Valmiiksi:
